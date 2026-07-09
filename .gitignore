@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector store (generated at runtime)
+chroma_store*/
+
+# OS
+.DS_Store
+Thumbs.db
